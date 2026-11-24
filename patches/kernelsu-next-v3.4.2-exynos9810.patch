@@ -419,3 +419,16 @@ index abcdd75f..49a1fa57 100644
  	}
  
  	if (!getenforce()) {
+diff --git a/uapi/supercall.h b/uapi/supercall.h
+index b2064554..d103e176 100644
+--- a/uapi/supercall.h
++++ b/uapi/supercall.h
+@@ -11,7 +11,7 @@
+ // 4: add KSU_GET_INFO_FLAG_BUNDLED
+ // 5: add EVENT_SERVICES with a start/skip result
+ // 6: add KSU_IOCTL_LOOKUP_SYMBOLS and KSU_GET_INFO_FLAG_PREINIT; modules.rc and preinit may live under /metadata/vold/ksu
+-#define KERNEL_SU_UAPI_VERSION 6
++#define KERNEL_SU_UAPI_VERSION 5 /* DuhanROM: 6 is a superset of 5; report 5 so the released v3.4.2 manager is fully featured */
+ 
+ /* Magic numbers for reboot hook to install fd */
+ #define KSU_INSTALL_MAGIC1 0xDEADBEEF
